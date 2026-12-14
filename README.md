@@ -201,9 +201,6 @@ This project is distributed under the MIT License. See [LICENSE](LICENSE) for de
 ## Author
 
 **Rahul Kumar Sharma**  
-B.Tech, Mining Engineering — IIT (ISM) Dhanbad  
-GitHub: [Rahul29999](https://github.com/Rahul29999)  
-LinkedIn: [Rahul Kumar Sharma](https://linkedin.com/in/rahul-kumar-sharma-aa0b57233)
 
 ---
 
